@@ -1,0 +1,31 @@
+import SharpKLS.General
+
+#print axioms hermitePoly_derivative_pair
+#print axioms hermitePoly_succ_eq
+#print axioms hermitePoly_ou
+#print axioms hermiteFun_deriv
+#print axioms hermiteFun_deriv_sq
+#print axioms hermiteFun_eigen
+#print axioms hermiteFun_lowering
+#print axioms hermiteFunR_deriv'
+#print axioms hermiteFunR_deriv_deriv
+#print axioms hermiteFunR_ou
+#print axioms hermiteFunR_threeTerm
+#print axioms hermitePoly_orthogonal
+#print axioms exists_hermite_expansion
+#print axioms hermite_expansion_inj
+#print axioms existsUnique_hermite_expansion
+#print axioms gaussian_poincare_poly
+#print axioms gaussian_poincare_poly_eq_iff
+#print axioms gaussian_poincare_stability
+#print axioms hermiteBasisVec_orthonormal
+#print axioms hermiteBasisVec_orthogonal_eq_bot
+#print axioms parseval_hermite
+#print axioms mean_eq_inner_hermiteLp_zero
+#print axioms variance_parseval_hermite
+#print axioms poincare_l2_spectral
+#print axioms gaussian_poincare_general
+#print axioms gaussian_poincare_general_smooth
+#print axioms gaussian_higher_spectral_gap
+#print axioms eq_zero_of_forall_inner_hermiteLp_eq_zero
+#print axioms integral_deriv_mul_hermite_eq

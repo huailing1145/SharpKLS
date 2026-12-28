@@ -1,0 +1,21 @@
+# Lean / Lake build artifacts
+.lake/
+build/
+*.olean
+*.ilean
+*.olean.hash
+*.ilean.hash
+*.trace
+*.c
+*.o
+*.so
+*.dll
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local verification output
+*.log
